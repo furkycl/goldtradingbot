@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-05",
+  "data": "yfinance GC=F",
+  "bars": 13762,
+  "accepted": false,
+  "reason": "candidate rejected: beats baseline in only 1/4 folds",
+  "baseline_oos": {
+    "median_score": 1.2087,
+    "worst_dd": 4.89,
+    "total_trades": 150,
+    "median_pf": 1.58,
+    "total_return_pct": 17.32,
+    "fold_return_pct": [
+      3.75,
+      1.62,
+      5.43,
+      6.52
+    ],
+    "fold_max_dd_pct": [
+      4.89,
+      2.74,
+      3.29,
+      3.38
+    ],
+    "fold_win_rate_pct": [
+      46.2,
+      39.3,
+      47.4,
+      53.3
+    ]
+  },
+  "holdout": {
+    "from": "2026-10-05 00:00:00+00:00",
+    "to": "2026-12-04 21:00:00+00:00",
+    "bars": 1001,
+    "current_params_forward_test": {
+      "start_equity": 10000.0,
+      "end_equity": 10690.76,
+      "return_pct": 6.91,
+      "max_drawdown_pct": 2.03,
+      "trades": 35,
+      "win_rate_pct": 48.6,
+      "profit_factor": 2.14,
+      "sharpe": 3.93,
+      "skipped_below_min_lot": 0,
+      "halts": [],
+      "score": 3.4039,
+      "bars": 1001
+    },
+    "candidate": null
+  },
+  "candidate_oos": {
+    "median_score": 0.7722,
+    "worst_dd": 5.23,
+    "total_trades": 133,
+    "median_pf": 1.46,
+    "total_return_pct": 10.46,
+    "fold_return_pct": [
+      1.91,
+      2.83,
+      4.55,
+      1.17
+    ],
+    "fold_max_dd_pct": [
+      5.23,
+      2.4,
+      3.54,
+      4.71
+    ],
+    "fold_win_rate_pct": [
+      40.5,
+      43.5,
+      40.6,
+      41.5
+    ]
+  }
+}
